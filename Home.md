@@ -13,7 +13,7 @@ Direct 直连模式<br/>
 ***
 ![all](https://github.com/wekan8/wekan/blob/master/ss2.png?raw=true)
 ***
-端口和密码查看自己后台。 shadowsocks 协议 请 在后台资料编辑中改为 compatible <br/>
+端口和密码查看自己后台。 shadowsocks 协议 建议在后台资料编辑中改为 compatible <br/>
 ***
 ![config](https://github.com/wekan8/wekan/blob/master/ss3.png?raw=true)
 ***
