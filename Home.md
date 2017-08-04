@@ -17,7 +17,7 @@ Direct 直连模式<br/>
 ***
 ![config](https://github.com/wekan8/wekan/blob/master/ss3.png?raw=true)
 ***
-----------------------测试可用配置如下------------------------<br/>
+----------------------后台测试可用配置如下------------------------<br/>
 端口<br/>
 你自己的端口<br/>
 密码<br/>
@@ -31,7 +31,7 @@ tls1.2_ticket_auth_compatible<br/>
 上次使用<br/>
 2017-08-03 13:06:13<br/>
 
-配置完毕后，选择开启关闭<br/>
+配置完毕后，勾选一个配置好的规则，如图中的ss日本<br/>
 点击状态， 小伞，开启，顶部出现VPN标志，STOP,点击关闭。<br/>
 ***
 ![on](https://github.com/wekan8/wekan/blob/master/ss4.png?raw=true)
